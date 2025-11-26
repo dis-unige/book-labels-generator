@@ -1,4 +1,4 @@
-# UNIGE book-labels-generator
+# UNIGE Library Book Labels Generator
 
 UNIGE Library generator of Book spine labels using Alma APIs and generating PDF labels sheets with LaTeX
 
